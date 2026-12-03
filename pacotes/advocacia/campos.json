@@ -1,0 +1,132 @@
+[
+  {
+    "chave": "area_direito",
+    "rotulo": "Área do direito",
+    "tipo": "selecao",
+    "opcoes": ["previdenciario", "trabalhista", "familia", "civel", "consumidor", "outro"],
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": "consulta_agendada",
+    "ajuda": "Escolha a área provável já na triagem: ela define o checklist de documentos que o cliente recebe."
+  },
+  {
+    "chave": "numero_cnj",
+    "rotulo": "Número do processo (CNJ)",
+    "tipo": "texto",
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": "caso_em_andamento",
+    "ajuda": "Número único do processo no formato do CNJ (0000000-00.0000.0.00.0000), preenchido assim que o pedido for protocolado."
+  },
+  {
+    "chave": "tribunal",
+    "rotulo": "Tribunal ou órgão",
+    "tipo": "texto",
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": "caso_em_andamento",
+    "ajuda": "Onde o caso corre (por exemplo, a justiça estadual, a do trabalho, a federal ou o órgão administrativo), para saber onde acompanhar."
+  },
+  {
+    "chave": "vara",
+    "rotulo": "Vara ou setor",
+    "tipo": "texto",
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": null,
+    "ajuda": "A vara, turma ou agência responsável, quando já se sabe; ajuda a equipe a achar o caso rápido."
+  },
+  {
+    "chave": "parte_contraria",
+    "rotulo": "Parte contrária",
+    "tipo": "texto",
+    "entidade": "caso",
+    "interno": true,
+    "obrigatorio_a_partir_da_etapa": "consulta_feita",
+    "ajuda": "Nome de quem está do outro lado do caso; fica só para a equipe e serve para checar conflito de interesse antes do contrato."
+  },
+  {
+    "chave": "fase",
+    "rotulo": "Fase do caso",
+    "tipo": "selecao",
+    "opcoes": ["conhecimento", "recurso", "execucao", "administrativo", "acordo", "encerrado"],
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": "caso_em_andamento",
+    "ajuda": "Em que fase o caso está agora; o portal traduz para o cliente em linguagem simples."
+  },
+  {
+    "chave": "proximo_prazo",
+    "rotulo": "Próximo prazo",
+    "tipo": "data",
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": null,
+    "ajuda": "A próxima data importante do caso (prazo, audiência, perícia); alimenta os alertas e os lembretes."
+  },
+  {
+    "chave": "honorarios_tipo",
+    "rotulo": "Tipo de honorários",
+    "tipo": "selecao",
+    "opcoes": ["fixo", "exito", "misto"],
+    "entidade": "caso",
+    "interno": true,
+    "obrigatorio_a_partir_da_etapa": "proposta_honorarios",
+    "ajuda": "Como o escritório cobra neste caso: valor fixo, só no êxito (se o cliente ganhar) ou os dois juntos."
+  },
+  {
+    "chave": "honorarios_valor",
+    "rotulo": "Valor dos honorários",
+    "tipo": "moeda",
+    "entidade": "caso",
+    "interno": true,
+    "obrigatorio_a_partir_da_etapa": "proposta_honorarios",
+    "ajuda": "O valor fixo combinado; no êxito, anote o percentual na observação do caso."
+  },
+  {
+    "chave": "oab_responsavel",
+    "rotulo": "Advogado responsável (OAB)",
+    "tipo": "texto",
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": "contrato_assinado",
+    "ajuda": "Nome e número da OAB de quem responde pelo caso; o cliente vê quem cuida dele."
+  },
+  {
+    "chave": "origem_contato",
+    "rotulo": "Como chegou ao escritório",
+    "tipo": "selecao",
+    "opcoes": ["indicacao", "site", "redes_sociais", "ja_era_cliente", "outro"],
+    "entidade": "caso",
+    "interno": true,
+    "obrigatorio_a_partir_da_etapa": "consulta_agendada",
+    "ajuda": "De onde veio o contato; mostra quais canais trazem cliente e quem indicou, para agradecer."
+  },
+  {
+    "chave": "data_consulta",
+    "rotulo": "Data da consulta inicial",
+    "tipo": "data",
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": "consulta_agendada",
+    "ajuda": "Dia da consulta marcada; dispara a confirmação e o lembrete automático."
+  },
+  {
+    "chave": "prazo_correndo",
+    "rotulo": "Há prazo correndo ou audiência marcada",
+    "tipo": "sim_nao",
+    "entidade": "caso",
+    "interno": true,
+    "obrigatorio_a_partir_da_etapa": "lead",
+    "ajuda": "Marque sim se a pessoa citou prazo, intimação ou audiência; o caso vai na hora para o advogado."
+  },
+  {
+    "chave": "telefone_whatsapp",
+    "rotulo": "WhatsApp do cliente",
+    "tipo": "telefone",
+    "entidade": "caso",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": "lead",
+    "ajuda": "Número com DDD por onde o cliente aceitou receber os avisos do caso; sem ele não há mensagem automática."
+  }
+]

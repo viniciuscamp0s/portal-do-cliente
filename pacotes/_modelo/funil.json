@@ -1,0 +1,39 @@
+{
+  "_comentario": "Funil do segmento. Liste as etapas na ordem em que o atendimento acontece. Apague todo campo _comentario antes de importar, se o seu CRM recusar campos extras.",
+  "nome": "Nome do funil",
+  "etapas": [
+    {
+      "_comentario": "chave: identificador sem acento e sem espaço. nome: título da coluna para a equipe. descricao: o que significa e quando o item entra. saida: quando sai. prazo_alerta_dias: inteiro ou null, parado mais que isso vira alerta. visivel_ao_cliente: true se aparece no portal. nome_ao_cliente: como o cliente lê, sem termo técnico. mensagem_ao_mudar: id de mensagens.json ou null.",
+      "chave": "primeiro_contato",
+      "nome": "Primeiro contato",
+      "descricao": "A pessoa escreveu pela primeira vez. Entra aqui todo contato novo.",
+      "saida": "Sai quando o serviço é combinado, ou quando a pessoa desiste.",
+      "prazo_alerta_dias": 2,
+      "visivel_ao_cliente": false,
+      "nome_ao_cliente": "Primeiro contato",
+      "mensagem_ao_mudar": null
+    },
+    {
+      "_comentario": "Etapa de trabalho: o cliente vê e recebe aviso ao entrar.",
+      "chave": "em_andamento",
+      "nome": "Em andamento",
+      "descricao": "O serviço foi combinado e a equipe está trabalhando nele.",
+      "saida": "Sai quando o serviço é entregue.",
+      "prazo_alerta_dias": 15,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Estamos trabalhando no seu pedido",
+      "mensagem_ao_mudar": "etapa_em_andamento"
+    },
+    {
+      "_comentario": "Última etapa: sem alerta de prazo.",
+      "chave": "concluido",
+      "nome": "Concluído",
+      "descricao": "O serviço foi entregue ao cliente.",
+      "saida": "Não tem saída. Pedido novo abre outro item desde a primeira etapa.",
+      "prazo_alerta_dias": null,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Pedido concluído",
+      "mensagem_ao_mudar": "etapa_concluido"
+    }
+  ]
+}

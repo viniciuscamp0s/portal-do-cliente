@@ -1,0 +1,18 @@
+{
+  "_comentario": "Manifesto do pacote. Troque nome (minúsculo, sem espaço), descricao e a lista de arquivos. Comece a versao em 0.1.0 e suba a cada mudança.",
+  "nome": "nome-do-segmento",
+  "versao": "0.1.0",
+  "idioma": "pt-BR",
+  "descricao": "Uma frase: para que tipo de negócio é o pacote e o que ele traz.",
+  "arquivos": [
+    "LEIA.md",
+    "pacote.json",
+    "funil.json",
+    "campos.json",
+    "etiquetas.json",
+    "mensagens.json",
+    "triagem.md",
+    "regras-do-conselho.md",
+    "checklists/exemplo.json"
+  ]
+}

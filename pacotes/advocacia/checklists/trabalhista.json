@@ -1,0 +1,17 @@
+{
+  "area": "trabalhista",
+  "documentos": [
+    { "chave": "documento_identidade", "nome": "Documento de identidade com foto", "obrigatorio": true, "ajuda_ao_cliente": "RG, CNH ou outro documento oficial com foto. Pode ser foto legível da frente e do verso." },
+    { "chave": "cpf", "nome": "CPF", "obrigatorio": true, "ajuda_ao_cliente": "Pode ser o cartão, a CNH ou o número no RG novo, se aparecer nele." },
+    { "chave": "comprovante_residencia", "nome": "Comprovante de residência recente", "obrigatorio": true, "ajuda_ao_cliente": "Conta de luz, água ou telefone dos últimos 3 meses." },
+    { "chave": "carteira_trabalho", "nome": "Carteira de trabalho", "obrigatorio": true, "ajuda_ao_cliente": "Páginas de foto, dados e do contrato com essa empresa. Se usa a carteira digital, mande os prints do aplicativo." },
+    { "chave": "holerites", "nome": "Holerites (contracheques)", "obrigatorio": true, "ajuda_ao_cliente": "Os recibos de pagamento que você tiver. Muitas empresas deixam baixar num aplicativo ou portal do funcionário." },
+    { "chave": "termo_rescisao", "nome": "Termo de rescisão (TRCT)", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: só se você já saiu da empresa. É o papel com as contas da sua saída." },
+    { "chave": "extrato_fgts", "nome": "Extrato do FGTS", "obrigatorio": false, "ajuda_ao_cliente": "Mostra se a empresa depositou o FGTS. Você baixa no aplicativo do FGTS com a senha do gov.br." },
+    { "chave": "contrato_trabalho", "nome": "Contrato de trabalho", "obrigatorio": false, "ajuda_ao_cliente": "Se você assinou um contrato separado da carteira, mande uma cópia." },
+    { "chave": "cartao_ponto", "nome": "Cartões de ponto ou registros de horário", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: importa quando há hora extra. Prints do aplicativo de ponto, fotos ou anotações suas." },
+    { "chave": "conversas_mensagens", "nome": "Conversas e mensagens com a empresa", "obrigatorio": false, "ajuda_ao_cliente": "Prints de WhatsApp, e-mails ou avisos que mostrem ordens, horários ou o que aconteceu. Mande com a data aparecendo." },
+    { "chave": "testemunhas", "nome": "Nome e contato de testemunhas", "obrigatorio": false, "ajuda_ao_cliente": "Pessoas que viram o que aconteceu no trabalho e aceitam falar, se for preciso. Só o nome e o telefone." },
+    { "chave": "atestados_medicos", "nome": "Atestados e laudos médicos", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: só se houve acidente, doença ligada ao trabalho ou afastamento." }
+  ]
+}

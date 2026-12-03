@@ -1,0 +1,17 @@
+{
+  "area": "familia",
+  "documentos": [
+    { "chave": "documento_identidade", "nome": "Documento de identidade com foto", "obrigatorio": true, "ajuda_ao_cliente": "RG, CNH ou outro documento oficial com foto. Pode ser foto legível da frente e do verso." },
+    { "chave": "cpf", "nome": "CPF", "obrigatorio": true, "ajuda_ao_cliente": "Pode ser o cartão, a CNH ou o número no RG novo, se aparecer nele." },
+    { "chave": "comprovante_residencia", "nome": "Comprovante de residência recente", "obrigatorio": true, "ajuda_ao_cliente": "Conta de luz, água ou telefone dos últimos 3 meses." },
+    { "chave": "certidao_casamento", "nome": "Certidão de casamento ou prova de união estável", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: em divórcio, a certidão de casamento; em união estável, a escritura ou o que prove a vida juntos." },
+    { "chave": "certidao_nascimento_filhos", "nome": "Certidão de nascimento dos filhos", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: pedida quando há filhos envolvidos (pensão, guarda, visitas). Pode ser cópia." },
+    { "chave": "comprovante_renda", "nome": "Comprovante de renda", "obrigatorio": false, "ajuda_ao_cliente": "Holerite, extrato do benefício ou declaração de imposto de renda. Importa em pensão e em pedido de justiça gratuita." },
+    { "chave": "gastos_filhos", "nome": "Comprovantes de gastos com os filhos", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: em pensão, junte boletos de escola, plano de saúde, remédio, roupa e alimentação." },
+    { "chave": "dados_outra_parte", "nome": "Dados da outra pessoa", "obrigatorio": false, "ajuda_ao_cliente": "Nome completo, endereço e, se souber, onde trabalha. Serve para a outra pessoa ser chamada no processo." },
+    { "chave": "documentos_bens", "nome": "Documentos dos bens", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: em partilha, escritura ou contrato do imóvel, documento do carro, extratos de contas." },
+    { "chave": "decisoes_anteriores", "nome": "Decisões ou acordos anteriores", "obrigatorio": false, "ajuda_ao_cliente": "Se já existe acordo ou decisão de pensão, guarda ou divórcio, mande a cópia." },
+    { "chave": "provas_conversas", "nome": "Conversas e outras provas", "obrigatorio": false, "ajuda_ao_cliente": "Prints de mensagens, fotos ou documentos que mostrem o que você contou na consulta. Mande com a data aparecendo." },
+    { "chave": "boletim_ocorrencia", "nome": "Boletim de ocorrência ou medida protetiva", "obrigatorio": false, "ajuda_ao_cliente": "Só se houve violência ou ameaça. Se você estiver em risco agora, avise a equipe na hora." }
+  ]
+}

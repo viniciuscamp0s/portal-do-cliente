@@ -1,0 +1,9 @@
+{
+  "_comentario": "Um arquivo por tipo de serviço. obrigatorio: true só para o que é pedido praticamente sempre. Quando depende do caso, diga isso na ajuda_ao_cliente.",
+  "area": "exemplo",
+  "documentos": [
+    { "chave": "documento_identidade", "nome": "Documento de identidade com foto", "obrigatorio": true, "ajuda_ao_cliente": "RG, CNH ou outro documento oficial com foto. Pode ser foto legível da frente e do verso." },
+    { "chave": "comprovante_residencia", "nome": "Comprovante de residência recente", "obrigatorio": true, "ajuda_ao_cliente": "Conta de luz, água ou telefone dos últimos 3 meses." },
+    { "chave": "documento_opcional", "nome": "Documento que depende do caso", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: diga em uma frase quando ele é pedido e onde o cliente consegue." }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "nome": "Escritório",
+  "etapas": [
+    {
+      "chave": "lead",
+      "nome": "Lead",
+      "descricao": "A pessoa escreveu ou ligou pela primeira vez e ainda não tem consulta marcada. Entra aqui todo primeiro contato.",
+      "saida": "Sai quando a consulta é marcada, ou quando a pessoa desiste ou não responde mais.",
+      "prazo_alerta_dias": 2,
+      "visivel_ao_cliente": false,
+      "nome_ao_cliente": "Primeiro contato",
+      "mensagem_ao_mudar": null
+    },
+    {
+      "chave": "consulta_agendada",
+      "nome": "Consulta agendada",
+      "descricao": "A consulta inicial tem dia, hora e local (ou link) definidos.",
+      "saida": "Sai quando a consulta acontece, ou volta para Lead se a pessoa faltar ou desmarcar.",
+      "prazo_alerta_dias": 7,
+      "visivel_ao_cliente": false,
+      "nome_ao_cliente": "Consulta marcada",
+      "mensagem_ao_mudar": "confirmacao_consulta"
+    },
+    {
+      "chave": "consulta_feita",
+      "nome": "Consulta feita",
+      "descricao": "O advogado já conversou com a pessoa e entendeu o caso. Falta mandar a proposta de honorários.",
+      "saida": "Sai quando a proposta de honorários é enviada, ou quando o escritório decide não atender o caso.",
+      "prazo_alerta_dias": 3,
+      "visivel_ao_cliente": false,
+      "nome_ao_cliente": "Consulta realizada",
+      "mensagem_ao_mudar": null
+    },
+    {
+      "chave": "proposta_honorarios",
+      "nome": "Proposta de honorários",
+      "descricao": "A proposta com o valor e a forma de pagamento foi enviada e espera a resposta da pessoa.",
+      "saida": "Sai quando a pessoa assina o contrato, ou quando recusa ou para de responder.",
+      "prazo_alerta_dias": 5,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Proposta enviada",
+      "mensagem_ao_mudar": "etapa_proposta_honorarios"
+    },
+    {
+      "chave": "contrato_assinado",
+      "nome": "Contrato assinado",
+      "descricao": "O contrato de honorários foi assinado. A pessoa agora é cliente do escritório.",
+      "saida": "Sai quando todos os documentos obrigatórios do checklist da área chegam.",
+      "prazo_alerta_dias": 7,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Contrato fechado",
+      "mensagem_ao_mudar": "etapa_contrato_assinado"
+    },
+    {
+      "chave": "documentos_recebidos",
+      "nome": "Documentos recebidos",
+      "descricao": "Os documentos obrigatórios chegaram e o advogado está preparando o pedido (a petição ou o requerimento).",
+      "saida": "Sai quando o pedido é protocolado no tribunal ou no órgão.",
+      "prazo_alerta_dias": 15,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Documentos completos, preparando o pedido",
+      "mensagem_ao_mudar": "etapa_documentos_recebidos"
+    },
+    {
+      "chave": "caso_em_andamento",
+      "nome": "Caso em andamento",
+      "descricao": "O pedido foi protocolado e o caso anda no tribunal ou no órgão. Audiências, prazos e movimentações acontecem aqui.",
+      "saida": "Sai quando tudo o que dependia das partes foi feito e o caso espera uma decisão, ou quando há acordo.",
+      "prazo_alerta_dias": 30,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Seu caso está andando",
+      "mensagem_ao_mudar": "etapa_caso_em_andamento"
+    },
+    {
+      "chave": "aguardando_decisao",
+      "nome": "Aguardando decisão",
+      "descricao": "O caso está parado à espera de uma decisão do juiz, do tribunal ou do órgão. Não há o que fazer até ela sair.",
+      "saida": "Sai quando a decisão sai: volta para Caso em andamento se couber recurso ou execução, ou vai para Encerrado.",
+      "prazo_alerta_dias": 60,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Esperando a decisão",
+      "mensagem_ao_mudar": "etapa_aguardando_decisao"
+    },
+    {
+      "chave": "encerrado",
+      "nome": "Encerrado",
+      "descricao": "O caso terminou: decisão final, acordo cumprido, desistência ou arquivamento.",
+      "saida": "Sai quando o encerramento é explicado ao cliente e os valores e documentos finais foram entregues.",
+      "prazo_alerta_dias": 10,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Caso encerrado",
+      "mensagem_ao_mudar": "etapa_encerrado"
+    },
+    {
+      "chave": "pos_venda",
+      "nome": "Pós-venda",
+      "descricao": "Relacionamento depois do caso: tirar dúvidas, pedir avaliação e indicação quando fizer sentido.",
+      "saida": "Não tem saída fixa. Se surgir um caso novo, abre-se outro caso desde a etapa Lead.",
+      "prazo_alerta_dias": null,
+      "visivel_ao_cliente": true,
+      "nome_ao_cliente": "Acompanhamento depois do caso",
+      "mensagem_ao_mudar": "etapa_pos_venda"
+    }
+  ]
+}

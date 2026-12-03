@@ -1,0 +1,27 @@
+[
+  {
+    "_comentario": "id: único, referenciado em funil.json. quando: o que dispara (etapa:<chave>, lembrete:<algo>, evento:<algo>, agenda:<algo>, manual:<algo>). texto: no máximo 4 linhas, uma ideia, sem emoji, sem promessa, termina com o próximo passo. variaveis: as chaves usadas no texto. observacao: o que a equipe confere antes de enviar.",
+    "id": "etapa_em_andamento",
+    "quando": "etapa:em_andamento",
+    "titulo": "Pedido em andamento",
+    "texto": "Olá, {nome}. Seu pedido com a {empresa} começou.\nQuem acompanha é {responsavel}.\nVocê acompanha cada passo aqui: {link_portal}",
+    "variaveis": ["nome", "empresa", "responsavel", "link_portal"],
+    "observacao": "Confira se o responsável certo está no pedido."
+  },
+  {
+    "id": "pedido_documentos",
+    "quando": "evento:checklist_criado",
+    "titulo": "Pedido de documentos",
+    "texto": "{nome}, para seguir precisamos destes documentos:\n{documentos_pendentes}\nPode mandar por aqui ou pelo portal: {link_portal}",
+    "variaveis": ["nome", "documentos_pendentes", "link_portal"],
+    "observacao": "Confira se a lista tem só o que falta de verdade."
+  },
+  {
+    "id": "etapa_concluido",
+    "quando": "etapa:concluido",
+    "titulo": "Pedido concluído",
+    "texto": "{nome}, seu pedido foi concluído.\nO resumo e os arquivos estão no portal: {link_portal}\nSe ficar alguma dúvida, é só responder aqui.",
+    "variaveis": ["nome", "link_portal"],
+    "observacao": "Só envie depois que a entrega foi conferida."
+  }
+]

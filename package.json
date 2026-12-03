@@ -1,0 +1,14 @@
+{
+  "name": "portal-do-cliente",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Portal do cliente, acompanhamento do caso e suporte no WhatsApp para qualquer negócio de serviço. Camada em cima do OPEN-CRM.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test",
+    "varredura": "node ferramentas/varredura.mjs",
+    "hooks:instalar": "git config core.hooksPath .githooks"
+  }
+}

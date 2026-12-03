@@ -1,0 +1,23 @@
+[
+  {
+    "_comentario": "tipo: texto, numero, moeda, data, selecao, sim_nao, telefone ou email. opcoes: só em selecao. entidade: a que registro o campo pertence (ex.: caso, pedido, paciente). interno: true nunca aparece ao cliente. obrigatorio_a_partir_da_etapa: chave de etapa ou null. ajuda: uma frase para quem preenche, com o porquê do campo.",
+    "chave": "tipo_servico",
+    "rotulo": "Tipo de serviço",
+    "tipo": "selecao",
+    "opcoes": ["opcao_a", "opcao_b", "outro"],
+    "entidade": "pedido",
+    "interno": false,
+    "obrigatorio_a_partir_da_etapa": "primeiro_contato",
+    "ajuda": "Escolha o serviço pedido; ele define o checklist de documentos do cliente."
+  },
+  {
+    "_comentario": "Exemplo de campo interno: nunca vai para o portal.",
+    "chave": "valor_combinado",
+    "rotulo": "Valor combinado",
+    "tipo": "moeda",
+    "entidade": "pedido",
+    "interno": true,
+    "obrigatorio_a_partir_da_etapa": "em_andamento",
+    "ajuda": "Valor fechado com o cliente; fica só para a equipe."
+  }
+]

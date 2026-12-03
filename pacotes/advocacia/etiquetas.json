@@ -1,0 +1,18 @@
+[
+  { "chave": "urgente", "rotulo": "Urgente", "uso": "Caso que precisa de ação do advogado hoje: prazo curto, prisão, violência, risco à saúde." },
+  { "chave": "prazo_hoje", "rotulo": "Prazo hoje", "uso": "Existe um prazo que vence hoje. Tira-se a etiqueta assim que o prazo for cumprido." },
+  { "chave": "prazo_semana", "rotulo": "Prazo na semana", "uso": "Existe um prazo nos próximos 7 dias; ajuda a organizar a agenda da equipe." },
+  { "chave": "aguardando_documento", "rotulo": "Aguardando documento", "uso": "Falta documento do checklist para seguir. Dispara o lembrete de documento pendente." },
+  { "chave": "aguardando_cliente", "rotulo": "Aguardando cliente", "uso": "O próximo passo depende de uma resposta ou decisão do cliente (não de documento)." },
+  { "chave": "audiencia_marcada", "rotulo": "Audiência marcada", "uso": "Há audiência com data definida. Dispara o lembrete de audiência." },
+  { "chave": "pericia_marcada", "rotulo": "Perícia marcada", "uso": "Há perícia médica ou técnica com data definida; o cliente precisa ser lembrado e orientado." },
+  { "chave": "acordo_em_negociacao", "rotulo": "Acordo em negociação", "uso": "Há conversa de acordo com a outra parte. Toda proposta passa pelo cliente antes de qualquer resposta." },
+  { "chave": "cliente_de_indicacao", "rotulo": "Cliente de indicação", "uso": "Chegou indicado por alguém; anote quem indicou para agradecer." },
+  { "chave": "sem_retorno_do_cliente", "rotulo": "Sem retorno do cliente", "uso": "O cliente não responde há mais de 7 dias. Pede contato por outro canal, não mais mensagens iguais." },
+  { "chave": "conflito_a_checar", "rotulo": "Conflito a checar", "uso": "Antes do contrato, conferir se o escritório já atende a parte contrária." },
+  { "chave": "prioridade_legal", "rotulo": "Prioridade na tramitação", "uso": "Cliente com direito a andamento prioritário (por exemplo, idade ou doença grave); confirmar o pedido no processo." },
+  { "chave": "honorarios_em_aberto", "rotulo": "Honorários em aberto", "uso": "Parcela de honorários vencida. Etiqueta interna, nunca aparece no portal." },
+  { "chave": "recurso_em_avaliacao", "rotulo": "Recurso em avaliação", "uso": "Saiu decisão e o advogado avalia com o cliente se cabe recurso. Prazo de recurso costuma ser curto." },
+  { "chave": "valor_a_receber", "rotulo": "Valor a receber", "uso": "Há valor liberado ou a liberar para o cliente; conferir alvará, conta e repasse." },
+  { "chave": "pediu_contato_humano", "rotulo": "Pediu falar com pessoa", "uso": "O cliente pediu atendimento de alguém da equipe; o agente para de responder e a equipe assume." }
+]

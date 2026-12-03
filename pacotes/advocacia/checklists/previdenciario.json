@@ -1,0 +1,17 @@
+{
+  "area": "previdenciario",
+  "documentos": [
+    { "chave": "documento_identidade", "nome": "Documento de identidade com foto", "obrigatorio": true, "ajuda_ao_cliente": "RG, CNH ou outro documento oficial com foto. Pode ser foto legível da frente e do verso." },
+    { "chave": "cpf", "nome": "CPF", "obrigatorio": true, "ajuda_ao_cliente": "Pode ser o cartão, a CNH ou o número no RG novo, se aparecer nele." },
+    { "chave": "comprovante_residencia", "nome": "Comprovante de residência recente", "obrigatorio": true, "ajuda_ao_cliente": "Conta de luz, água ou telefone dos últimos 3 meses. Se estiver no nome de outra pessoa, avise a equipe." },
+    { "chave": "carteira_trabalho", "nome": "Carteiras de trabalho (todas)", "obrigatorio": true, "ajuda_ao_cliente": "Todas as carteiras que você tiver, inclusive as antigas, com as páginas de foto, dados e contratos. Se usa a carteira digital, mande os prints do aplicativo." },
+    { "chave": "cnis", "nome": "Extrato de contribuições (CNIS)", "obrigatorio": true, "ajuda_ao_cliente": "É o extrato com todo o tempo em que você contribuiu ao INSS. Você baixa no aplicativo ou no site Meu INSS, com a senha do gov.br." },
+    { "chave": "carnes_contribuicao", "nome": "Carnês ou guias de contribuição", "obrigatorio": false, "ajuda_ao_cliente": "Só se você pagou o INSS por conta própria (autônomo ou facultativo). Junte os comprovantes que tiver." },
+    { "chave": "laudos_medicos", "nome": "Laudos, exames e receitas médicas", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: só para benefício por doença ou deficiência. Junte os mais recentes e os que mostram desde quando começou o problema." },
+    { "chave": "ppp_ltcat", "nome": "Formulário de atividade especial (PPP)", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: só se você trabalhou exposto a barulho, produto químico ou risco. Você pede no RH da empresa onde trabalhou." },
+    { "chave": "carta_indeferimento", "nome": "Carta de negativa do INSS", "obrigatorio": false, "ajuda_ao_cliente": "Se você já pediu o benefício e o INSS negou, mande a carta ou o print da decisão no Meu INSS." },
+    { "chave": "certidao_civil", "nome": "Certidão de nascimento ou casamento", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: pedida em pensão por morte e quando o nome mudou. Pode ser cópia." },
+    { "chave": "certidao_obito", "nome": "Certidão de óbito", "obrigatorio": false, "ajuda_ao_cliente": "Só em pensão por morte: a certidão de óbito da pessoa que faleceu." },
+    { "chave": "provas_atividade_rural", "nome": "Provas de trabalho rural", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: só para quem trabalhou na roça. Notas de venda de produção, contrato de arrendamento, ficha do sindicato rural, documentos com a profissão de lavrador." }
+  ]
+}

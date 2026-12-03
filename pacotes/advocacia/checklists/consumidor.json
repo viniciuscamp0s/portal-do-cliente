@@ -1,0 +1,17 @@
+{
+  "area": "consumidor",
+  "documentos": [
+    { "chave": "documento_identidade", "nome": "Documento de identidade com foto", "obrigatorio": true, "ajuda_ao_cliente": "RG, CNH ou outro documento oficial com foto. Pode ser foto legível da frente e do verso." },
+    { "chave": "cpf", "nome": "CPF", "obrigatorio": true, "ajuda_ao_cliente": "Pode ser o cartão, a CNH ou o número no RG novo, se aparecer nele." },
+    { "chave": "comprovante_residencia", "nome": "Comprovante de residência recente", "obrigatorio": true, "ajuda_ao_cliente": "Conta de luz, água ou telefone dos últimos 3 meses." },
+    { "chave": "nota_fiscal", "nome": "Nota fiscal ou comprovante da compra", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: em compra de produto ou serviço, a nota fiscal, o recibo ou o e-mail de confirmação do pedido." },
+    { "chave": "faturas_cobrancas", "nome": "Faturas ou cobranças", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: em cobrança indevida, as faturas, boletos ou extratos com o valor errado." },
+    { "chave": "protocolos_atendimento", "nome": "Protocolos de atendimento", "obrigatorio": false, "ajuda_ao_cliente": "Os números de protocolo das ligações ou chats com a empresa, com a data. Anote mesmo que seja num papel." },
+    { "chave": "conversas_mensagens", "nome": "Conversas, e-mails e prints", "obrigatorio": false, "ajuda_ao_cliente": "Prints do chat, e-mails ou mensagens com a empresa. Mande com a data aparecendo." },
+    { "chave": "reclamacoes_registradas", "nome": "Reclamações já registradas", "obrigatorio": false, "ajuda_ao_cliente": "Se você reclamou em órgão de defesa do consumidor ou em site de reclamação, mande o print ou o número." },
+    { "chave": "negativacao", "nome": "Consulta de nome negativado", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: se seu nome foi para lista de devedores, mande o print da consulta com a data." },
+    { "chave": "fotos_produto", "nome": "Fotos ou vídeos do produto", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: se o produto veio com defeito, fotos que mostrem o problema." },
+    { "chave": "contrato_servico", "nome": "Contrato ou termos do serviço", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: contrato de plano, banco, internet ou viagem. Se não tiver, a equipe ajuda a pedir." },
+    { "chave": "comprovante_prejuizo", "nome": "Comprovantes de prejuízo", "obrigatorio": false, "ajuda_ao_cliente": "Gastos que você teve por causa do problema: transporte, hospedagem, conserto, remédio." }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "nome": "advocacia",
+  "versao": "0.1.0",
+  "idioma": "pt-BR",
+  "descricao": "Pacote de segmento para escritório de advocacia que atende pessoa física (previdenciário, trabalhista, família, cível e consumidor): funil do caso, campos, etiquetas, checklists de documentos, mensagens ao cliente, roteiro de triagem e quadro de regras do conselho de classe. Todo texto é modelo e a equipe do escritório revisa antes de usar.",
+  "arquivos": [
+    "LEIA.md",
+    "pacote.json",
+    "funil.json",
+    "campos.json",
+    "etiquetas.json",
+    "mensagens.json",
+    "triagem.md",
+    "regras-do-conselho.md",
+    "checklists/previdenciario.json",
+    "checklists/trabalhista.json",
+    "checklists/familia.json",
+    "checklists/civel.json",
+    "checklists/consumidor.json"
+  ]
+}

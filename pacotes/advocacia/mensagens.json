@@ -1,0 +1,122 @@
+[
+  {
+    "id": "confirmacao_consulta",
+    "quando": "etapa:consulta_agendada",
+    "titulo": "Confirmação da consulta",
+    "texto": "Olá, {nome}. Sua consulta com o {escritorio} está marcada.\nDia {data}, às {hora}.\nLocal: {local}.\nSe precisar mudar o horário, responda esta mensagem.",
+    "variaveis": ["nome", "escritorio", "data", "hora", "local"],
+    "observacao": "Confira se o local é o endereço certo ou o link da chamada. Só envie para quem pediu a consulta."
+  },
+  {
+    "id": "lembrete_consulta",
+    "quando": "lembrete:consulta_agendada:1_dia_antes",
+    "titulo": "Lembrete da consulta",
+    "texto": "Olá, {nome}. Amanhã é a sua consulta com {responsavel}.\nDia {data}, às {hora}, em {local}.\nSe tiver documentos sobre o caso, leve ou mande antes por aqui.",
+    "variaveis": ["nome", "responsavel", "data", "hora", "local"],
+    "observacao": "Envie no dia anterior, em horário comercial. Se a consulta foi remarcada, confira a data nova antes."
+  },
+  {
+    "id": "etapa_proposta_honorarios",
+    "quando": "etapa:proposta_honorarios",
+    "titulo": "Proposta enviada",
+    "texto": "Olá, {nome}. Obrigado pela conversa com {responsavel}.\nA proposta de honorários (o valor do nosso trabalho e a forma de pagar) já está no seu portal.\nVeja aqui: {link_portal}\nQualquer dúvida sobre ela, responda esta mensagem.",
+    "variaveis": ["nome", "responsavel", "link_portal"],
+    "observacao": "Confira se a proposta certa está anexada no portal antes de enviar. Valor nunca vai no texto da mensagem."
+  },
+  {
+    "id": "etapa_contrato_assinado",
+    "quando": "etapa:contrato_assinado",
+    "titulo": "Contrato fechado",
+    "texto": "Olá, {nome}. Contrato recebido, agora o {escritorio} cuida do seu caso.\nQuem acompanha é {responsavel}.\nO próximo passo é juntar os documentos, e a lista já está no portal: {link_portal}",
+    "variaveis": ["nome", "escritorio", "responsavel", "link_portal"],
+    "observacao": "Confira se o checklist da área certa foi ligado ao caso antes de enviar."
+  },
+  {
+    "id": "pedido_documentos",
+    "quando": "evento:checklist_criado",
+    "titulo": "Pedido de documentos",
+    "texto": "{nome}, para começar seu caso precisamos destes documentos:\n{documentos_pendentes}\nPode mandar foto legível por aqui ou pelo portal: {link_portal}",
+    "variaveis": ["nome", "documentos_pendentes", "link_portal"],
+    "observacao": "Confira se a lista tem só o que falta de verdade. Lista longa: mande primeiro os obrigatórios."
+  },
+  {
+    "id": "lembrete_documento",
+    "quando": "lembrete:documento_pendente:5_dias",
+    "titulo": "Lembrete de documento pendente",
+    "texto": "Olá, {nome}. Ainda faltam estes documentos para seguir com seu caso:\n{documentos_pendentes}\nSe tiver dificuldade para conseguir algum, responda e a gente ajuda.",
+    "variaveis": ["nome", "documentos_pendentes"],
+    "observacao": "No máximo um lembrete por semana. Depois do segundo sem resposta, use a etiqueta Sem retorno do cliente e tente contato por telefone."
+  },
+  {
+    "id": "etapa_documentos_recebidos",
+    "quando": "etapa:documentos_recebidos",
+    "titulo": "Documentos completos",
+    "texto": "{nome}, recebemos todos os documentos. Obrigado.\nAgora {responsavel} prepara o pedido do seu caso.\nVocê recebe um aviso aqui quando ele for entregue.",
+    "variaveis": ["nome", "responsavel"],
+    "observacao": "Só envie depois de conferir que os documentos obrigatórios estão legíveis e completos."
+  },
+  {
+    "id": "etapa_caso_em_andamento",
+    "quando": "etapa:caso_em_andamento",
+    "titulo": "Caso em andamento",
+    "texto": "{nome}, o pedido do seu caso foi entregue e agora ele está andando.\nCada novidade aparece no seu portal: {link_portal}\nO próximo aviso chega quando houver movimentação.",
+    "variaveis": ["nome", "link_portal"],
+    "observacao": "Confira se o número do processo e o tribunal já estão preenchidos no caso. Não fale de prazo para decisão."
+  },
+  {
+    "id": "nova_movimentacao",
+    "quando": "evento:movimentacao_processo",
+    "titulo": "Nova movimentação",
+    "texto": "{nome}, houve uma novidade no seu caso:\n{movimentacao_em_linguagem_simples}\nDetalhes no portal: {link_portal}",
+    "variaveis": ["nome", "movimentacao_em_linguagem_simples", "link_portal"],
+    "observacao": "Leia a tradução da movimentação antes de enviar. Decisão desfavorável, sentença ou acordo: o advogado liga antes, a mensagem não vai sozinha."
+  },
+  {
+    "id": "lembrete_audiencia",
+    "quando": "lembrete:audiencia:3_dias_antes",
+    "titulo": "Lembrete de audiência",
+    "texto": "{nome}, sua audiência (o encontro com o juiz) é no dia {data}, às {hora}.\nLocal: {local}.\nChegue 30 minutos antes, com documento com foto.",
+    "variaveis": ["nome", "data", "hora", "local"],
+    "observacao": "Confira se a audiência é presencial ou por vídeo e se o local é o link certo. Se o cliente precisa levar testemunha, o advogado avisa à parte."
+  },
+  {
+    "id": "etapa_aguardando_decisao",
+    "quando": "etapa:aguardando_decisao",
+    "titulo": "Esperando a decisão",
+    "texto": "{nome}, tudo o que dependia de nós no seu caso foi feito.\nAgora ele espera a decisão do juiz ou do órgão.\nAssim que ela sair, você recebe um aviso aqui.",
+    "variaveis": ["nome"],
+    "observacao": "Nunca diga quando a decisão vai sair. Se o cliente perguntar, a resposta é que não há prazo certo."
+  },
+  {
+    "id": "resumo_semanal",
+    "quando": "agenda:semanal",
+    "titulo": "Resumo da semana",
+    "texto": "Olá, {nome}. Resumo do seu caso nesta semana:\n{movimentacao_em_linguagem_simples}\nTudo está no portal: {link_portal}",
+    "variaveis": ["nome", "movimentacao_em_linguagem_simples", "link_portal"],
+    "observacao": "Só para quem aceitou receber o resumo. Semana sem novidade: escreva que o caso segue sem movimentação nova, sem inventar atividade."
+  },
+  {
+    "id": "etapa_encerrado",
+    "quando": "etapa:encerrado",
+    "titulo": "Caso encerrado",
+    "texto": "{nome}, seu caso chegou ao fim.\n{responsavel} vai explicar o resultado e os próximos passos com você.\nO resumo final já está no portal: {link_portal}",
+    "variaveis": ["nome", "responsavel", "link_portal"],
+    "observacao": "Só envie depois que o advogado falou com o cliente. Valores a receber e documentos finais precisam estar no portal."
+  },
+  {
+    "id": "etapa_pos_venda",
+    "quando": "etapa:pos_venda",
+    "titulo": "Acompanhamento depois do caso",
+    "texto": "Olá, {nome}. Obrigado pela confiança no {escritorio}.\nSeu portal continua aberto para consultar os documentos do caso.\nSe surgir alguma dúvida, é só responder aqui.",
+    "variaveis": ["nome", "escritorio"],
+    "observacao": "Envie alguns dias depois do encerramento. Não junte com pedido de indicação na mesma mensagem."
+  },
+  {
+    "id": "pedido_indicacao",
+    "quando": "manual:pos_venda",
+    "titulo": "Pedido de indicação",
+    "texto": "Olá, {nome}. Se você conhece alguém que precisa de orientação jurídica, pode passar o nosso contato.\nA pessoa fala direto com {responsavel}.",
+    "variaveis": ["nome", "responsavel"],
+    "observacao": "Envio manual, só para cliente que encerrou o caso satisfeito. Confira com a seccional se o pedido de indicação é permitido do jeito que o escritório faz. Nunca ofereça vantagem em troca."
+  }
+]

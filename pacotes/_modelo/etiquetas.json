@@ -1,0 +1,5 @@
+[
+  { "_comentario": "chave sem acento, rotulo como aparece na tela, uso: quando aplicar e quando tirar.", "chave": "urgente", "rotulo": "Urgente", "uso": "Precisa de ação da equipe hoje." },
+  { "chave": "aguardando_documento", "rotulo": "Aguardando documento", "uso": "Falta documento do checklist para seguir. Dispara o lembrete." },
+  { "chave": "aguardando_cliente", "rotulo": "Aguardando cliente", "uso": "O próximo passo depende de resposta ou decisão do cliente." }
+]

@@ -1,0 +1,17 @@
+{
+  "area": "civel",
+  "documentos": [
+    { "chave": "documento_identidade", "nome": "Documento de identidade com foto", "obrigatorio": true, "ajuda_ao_cliente": "RG, CNH ou outro documento oficial com foto. Pode ser foto legível da frente e do verso." },
+    { "chave": "cpf", "nome": "CPF", "obrigatorio": true, "ajuda_ao_cliente": "Pode ser o cartão, a CNH ou o número no RG novo, se aparecer nele." },
+    { "chave": "comprovante_residencia", "nome": "Comprovante de residência recente", "obrigatorio": true, "ajuda_ao_cliente": "Conta de luz, água ou telefone dos últimos 3 meses." },
+    { "chave": "contrato", "nome": "Contrato ou acordo do caso", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: se o problema nasceu de um contrato (aluguel, compra, serviço, empréstimo), mande a cópia completa." },
+    { "chave": "comprovantes_pagamento", "nome": "Comprovantes de pagamento", "obrigatorio": false, "ajuda_ao_cliente": "Recibos, transferências, boletos pagos ou extratos que mostrem o dinheiro envolvido." },
+    { "chave": "conversas_mensagens", "nome": "Conversas e e-mails", "obrigatorio": false, "ajuda_ao_cliente": "Prints de WhatsApp ou e-mails com a outra parte. Mande com a data e o número ou endereço aparecendo." },
+    { "chave": "fotos_videos", "nome": "Fotos e vídeos", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: do dano, do local ou do objeto. Se puder, com data." },
+    { "chave": "orcamentos_notas", "nome": "Orçamentos e notas fiscais", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: para mostrar quanto custa consertar ou quanto você já gastou." },
+    { "chave": "boletim_ocorrencia", "nome": "Boletim de ocorrência", "obrigatorio": false, "ajuda_ao_cliente": "Só se você registrou o fato na polícia (acidente, furto, ameaça)." },
+    { "chave": "dados_outra_parte", "nome": "Dados da outra parte", "obrigatorio": false, "ajuda_ao_cliente": "Nome completo ou da empresa, CPF ou CNPJ e endereço, se você souber." },
+    { "chave": "notificacoes", "nome": "Notificações e cartas recebidas ou enviadas", "obrigatorio": false, "ajuda_ao_cliente": "Cartas de cobrança, notificações ou avisos trocados com a outra parte. Se recebeu papel da justiça, mande na hora." },
+    { "chave": "comprovante_renda", "nome": "Comprovante de renda", "obrigatorio": false, "ajuda_ao_cliente": "Depende do caso: pedido quando se avalia justiça gratuita (processo sem pagar as custas)." }
+  ]
+}

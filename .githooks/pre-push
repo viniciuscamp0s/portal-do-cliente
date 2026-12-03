@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+# Portões antes de qualquer push. Ligue com: git config core.hooksPath .githooks
+set -e
+# Privacidade primeiro: nada sai com dado pessoal ou interno (ferramentas/varredura.mjs, termos em publicar.local.json).
+node "$(git rev-parse --show-toplevel)/ferramentas/varredura.mjs" --pre-push
+npm test --silent
