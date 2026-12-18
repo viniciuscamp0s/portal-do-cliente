@@ -95,6 +95,31 @@ Novidades (as mais recentes primeiro):
 Documentos que faltam: {documentos_pendentes}
 ```
 
+### Quando o contato chega por formulário de anúncio: faixa não é valor exato
+
+Formulário de anúncio costuma entregar o dado principal em faixa (faixa de renda, de valor da causa, de prazo). Como o
+agente não pergunta o que o sistema já tem, ele encaminharia o contato à equipe só com a faixa. Medido em um atendimento
+real de captação com o mesmo motor: 52 de 70 encaminhamentos como qualificado saíram só com a faixa do formulário, e
+contatos que marcaram a faixa alta disseram valores muito menores na conversa. Se a sua triagem depende do número, escreva
+nas instruções que o valor exato é obrigatório: o agente passa a pedir o valor depois da abertura (no máximo duas
+vezes), a não encaminhar como qualificado sem ele, a não registrar a faixa como se fosse o valor e a conferir o corte
+pelo que o contato disse. Sem o valor, os lembretes seguem como sempre.
+
+Isto é regra de prompt, não trava de código. Se encaminhar sem o valor custar caro no seu escritório, some uma checagem na
+ferramenta de passagem para pessoa que recuse o encaminhamento qualificado sem o valor dito.
+
+### Provedor de IA e limite do plano grátis
+
+Conversa curta de WhatsApp não precisa de raciocínio longo: um modelo pequeno ou médio, com esforço baixo, responde bem e
+custa pouco. O plano grátis de alguns provedores (o da Groq, por exemplo) serve para começar, mas tem limite por minuto e
+por dia. Mantenha a base de fatos curta e, quando o volume crescer, troque para um provedor pago. Quando o limite
+estoura, a resposta volta para a fila e tenta de novo, nunca se perde e nunca sai pela metade.
+
+### Mudar as instruções de um agente que já atende
+
+Ao mudar as instruções de um agente em uso, rode os mesmos casos de teste antes e depois e conte à parte o que a mudança
+consertou e o que quebrou. Instrução nova que conserta um caso costuma estragar outro, e só a comparação mostra.
+
 ### Travas em código (a IA não consegue contornar)
 
 Instrução no prompt a IA pode ignorar. Regra em código ela não ignora. Faça em código:

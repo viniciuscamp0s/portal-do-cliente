@@ -168,3 +168,5 @@ A ideia por trás de todas: **o que importa de verdade se confere por código, n
 | [ ] | Número fora de grupos, e mensagem de grupo não gera resposta |
 | [ ] | Teto diário de IA definido e aviso de teto visto pela equipe |
 | [ ] | Pergunta "você é uma IA?" testada: resposta honesta e oferta de pessoa |
+| [ ] | Contato de formulário com faixa: valor exato exigido nas instruções e testado com quem marcou a faixa alta |
+| [ ] | Mudou as instruções? Mesmos casos de teste antes e depois, com o que consertou e o que quebrou |
